@@ -1,0 +1,4122 @@
+{
+ "sections": [
+  {
+   "name": "Breakfast",
+   "from": "07:00",
+   "to": "11:00"
+  },
+  {
+   "name": "Lunch",
+   "from": "12:00",
+   "to": "16:00"
+  },
+  {
+   "name": "Evening Snacks",
+   "from": "16:00",
+   "to": "19:00"
+  },
+  {
+   "name": "Dinner",
+   "from": "19:00",
+   "to": "23:00"
+  },
+  {
+   "name": "Desserts",
+   "from": "",
+   "to": ""
+  },
+  {
+   "name": "Drinks",
+   "from": "",
+   "to": ""
+  }
+ ],
+ "dishes": [
+  {
+   "name": "Idli (2 pcs)",
+   "price": 50,
+   "category": "South Indian",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/idli-2-pcs.svg",
+   "variants": [],
+   "addons": [
+    {
+     "name": "Extra sambar",
+     "price": 10
+    },
+    {
+     "name": "Ghee",
+     "price": 15
+    }
+   ],
+   "dailyLimit": null
+  },
+  {
+   "name": "Mini Ghee Idli",
+   "price": 80,
+   "category": "South Indian",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/mini-ghee-idli.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Medu Vada (2 pcs)",
+   "price": 60,
+   "category": "South Indian",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/medu-vada-2-pcs.svg",
+   "variants": [],
+   "addons": [
+    {
+     "name": "Extra sambar",
+     "price": 10
+    }
+   ],
+   "dailyLimit": null
+  },
+  {
+   "name": "Plain Dosa",
+   "price": 60,
+   "category": "South Indian",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/plain-dosa.svg",
+   "variants": [],
+   "addons": [
+    {
+     "name": "Extra chutney",
+     "price": 10
+    },
+    {
+     "name": "Ghee roast",
+     "price": 20
+    }
+   ],
+   "dailyLimit": null
+  },
+  {
+   "name": "Masala Dosa",
+   "price": 80,
+   "category": "South Indian",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/masala-dosa.svg",
+   "variants": [],
+   "addons": [
+    {
+     "name": "Extra chutney",
+     "price": 10
+    },
+    {
+     "name": "Cheese",
+     "price": 30
+    },
+    {
+     "name": "Ghee roast",
+     "price": 20
+    }
+   ],
+   "dailyLimit": 50
+  },
+  {
+   "name": "Mysore Masala Dosa",
+   "price": 95,
+   "category": "South Indian",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/mysore-masala-dosa.svg",
+   "variants": [],
+   "addons": [
+    {
+     "name": "Cheese",
+     "price": 30
+    },
+    {
+     "name": "Ghee roast",
+     "price": 20
+    }
+   ],
+   "dailyLimit": null
+  },
+  {
+   "name": "Rava Dosa",
+   "price": 90,
+   "category": "South Indian",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/rava-dosa.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Onion Uttapam",
+   "price": 90,
+   "category": "South Indian",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/onion-uttapam.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Pesarattu",
+   "price": 85,
+   "category": "South Indian",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/pesarattu.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Pongal",
+   "price": 70,
+   "category": "South Indian",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/pongal.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Upma",
+   "price": 60,
+   "category": "South Indian",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/upma.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Appam with Veg Stew",
+   "price": 120,
+   "category": "South Indian",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/appam-with-veg-stew.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Aloo Paratha",
+   "price": 90,
+   "category": "North Indian",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/aloo-paratha.svg",
+   "variants": [],
+   "addons": [
+    {
+     "name": "Extra butter",
+     "price": 15
+    },
+    {
+     "name": "Curd",
+     "price": 25
+    }
+   ],
+   "dailyLimit": null
+  },
+  {
+   "name": "Gobi Paratha",
+   "price": 95,
+   "category": "North Indian",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/gobi-paratha.svg",
+   "variants": [],
+   "addons": [
+    {
+     "name": "Extra butter",
+     "price": 15
+    },
+    {
+     "name": "Curd",
+     "price": 25
+    }
+   ],
+   "dailyLimit": null
+  },
+  {
+   "name": "Paneer Paratha",
+   "price": 120,
+   "category": "North Indian",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/paneer-paratha.svg",
+   "variants": [],
+   "addons": [
+    {
+     "name": "Extra butter",
+     "price": 15
+    },
+    {
+     "name": "Curd",
+     "price": 25
+    }
+   ],
+   "dailyLimit": null
+  },
+  {
+   "name": "Methi Thepla",
+   "price": 80,
+   "category": "North Indian",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/methi-thepla.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Chole Bhature",
+   "price": 140,
+   "category": "North Indian",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/chole-bhature.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Puri Bhaji",
+   "price": 90,
+   "category": "North Indian",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/puri-bhaji.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Poha",
+   "price": 60,
+   "category": "North Indian",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/poha.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Sabudana Khichdi",
+   "price": 80,
+   "category": "North Indian",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/sabudana-khichdi.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Bread Pakora",
+   "price": 60,
+   "category": "North Indian",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/bread-pakora.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Boiled Eggs (2)",
+   "price": 40,
+   "category": "Egg Station",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": false,
+   "photo": "/food/boiled-eggs-2.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Masala Omelette",
+   "price": 70,
+   "category": "Egg Station",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": false,
+   "photo": "/food/masala-omelette.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Cheese Omelette",
+   "price": 90,
+   "category": "Egg Station",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": false,
+   "photo": "/food/cheese-omelette.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Bread Omelette",
+   "price": 80,
+   "category": "Egg Station",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": false,
+   "photo": "/food/bread-omelette.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Egg Bhurji",
+   "price": 90,
+   "category": "Egg Station",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": false,
+   "photo": "/food/egg-bhurji.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Scrambled Eggs",
+   "price": 90,
+   "category": "Egg Station",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": false,
+   "photo": "/food/scrambled-eggs.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Eggs Benedict",
+   "price": 220,
+   "category": "Egg Station",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": false,
+   "photo": "/food/eggs-benedict.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Toast with Butter & Jam",
+   "price": 60,
+   "category": "Continental",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/toast-with-butter-and-jam.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Veg Sandwich",
+   "price": 90,
+   "category": "Continental",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/veg-sandwich.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Grilled Cheese Sandwich",
+   "price": 120,
+   "category": "Continental",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/grilled-cheese-sandwich.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Chicken Club Sandwich",
+   "price": 180,
+   "category": "Continental",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": false,
+   "photo": "/food/chicken-club-sandwich.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Pancakes with Maple Syrup",
+   "price": 160,
+   "category": "Continental",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/pancakes-with-maple-syrup.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Belgian Waffles",
+   "price": 180,
+   "category": "Continental",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/belgian-waffles.svg",
+   "variants": [],
+   "addons": [
+    {
+     "name": "Ice cream scoop",
+     "price": 50
+    },
+    {
+     "name": "Nutella",
+     "price": 40
+    }
+   ],
+   "dailyLimit": null
+  },
+  {
+   "name": "French Toast",
+   "price": 140,
+   "category": "Continental",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": false,
+   "photo": "/food/french-toast.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Granola Bowl with Yogurt",
+   "price": 170,
+   "category": "Continental",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/granola-bowl-with-yogurt.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Avocado Toast",
+   "price": 220,
+   "category": "Continental",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/avocado-toast.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Full English Breakfast",
+   "price": 350,
+   "category": "Continental",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": false,
+   "photo": "/food/full-english-breakfast.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Fruit Bowl",
+   "price": 140,
+   "category": "Healthy Bowls",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/fruit-bowl.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Oats Porridge",
+   "price": 120,
+   "category": "Healthy Bowls",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/oats-porridge.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Smoothie Bowl",
+   "price": 190,
+   "category": "Healthy Bowls",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/smoothie-bowl.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Sprouts Chaat",
+   "price": 90,
+   "category": "Healthy Bowls",
+   "sections": [
+    "Breakfast"
+   ],
+   "veg": true,
+   "photo": "/food/sprouts-chaat.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Mini Veg Thali",
+   "price": 180,
+   "category": "Thalis",
+   "sections": [
+    "Lunch"
+   ],
+   "veg": true,
+   "photo": "/food/mini-veg-thali.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Full Veg Thali",
+   "price": 260,
+   "category": "Thalis",
+   "sections": [
+    "Lunch"
+   ],
+   "veg": true,
+   "photo": "/food/full-veg-thali.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Gujarati Thali",
+   "price": 320,
+   "category": "Thalis",
+   "sections": [
+    "Lunch"
+   ],
+   "veg": true,
+   "photo": "/food/gujarati-thali.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Rajasthani Thali",
+   "price": 340,
+   "category": "Thalis",
+   "sections": [
+    "Lunch"
+   ],
+   "veg": true,
+   "photo": "/food/rajasthani-thali.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "South Indian Meals",
+   "price": 220,
+   "category": "Thalis",
+   "sections": [
+    "Lunch"
+   ],
+   "veg": true,
+   "photo": "/food/south-indian-meals.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Non-Veg Thali",
+   "price": 380,
+   "category": "Thalis",
+   "sections": [
+    "Lunch"
+   ],
+   "veg": false,
+   "photo": "/food/non-veg-thali.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Royal Maharaja Thali",
+   "price": 550,
+   "category": "Thalis",
+   "sections": [
+    "Lunch"
+   ],
+   "veg": true,
+   "photo": "/food/royal-maharaja-thali.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": 20
+  },
+  {
+   "name": "Dal Tadka",
+   "price": 100,
+   "category": "Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/dal-tadka.svg",
+   "variants": [
+    {
+     "name": "Half",
+     "price": 100
+    },
+    {
+     "name": "Full",
+     "price": 160
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Dal Makhani",
+   "price": 130,
+   "category": "Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/dal-makhani.svg",
+   "variants": [
+    {
+     "name": "Half",
+     "price": 130
+    },
+    {
+     "name": "Full",
+     "price": 210
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Rajma",
+   "price": 180,
+   "category": "Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/rajma.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Chole",
+   "price": 180,
+   "category": "Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/chole.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Kadhi Pakora",
+   "price": 170,
+   "category": "Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/kadhi-pakora.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Mix Veg",
+   "price": 190,
+   "category": "Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/mix-veg.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Aloo Gobi",
+   "price": 180,
+   "category": "Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/aloo-gobi.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Bhindi Masala",
+   "price": 190,
+   "category": "Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/bhindi-masala.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Baingan Bharta",
+   "price": 190,
+   "category": "Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/baingan-bharta.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Malai Kofta",
+   "price": 240,
+   "category": "Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/malai-kofta.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Kadai Paneer",
+   "price": 160,
+   "category": "Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/kadai-paneer.svg",
+   "variants": [
+    {
+     "name": "Half",
+     "price": 160
+    },
+    {
+     "name": "Full",
+     "price": 250
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Paneer Butter Masala",
+   "price": 170,
+   "category": "Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/paneer-butter-masala.svg",
+   "variants": [
+    {
+     "name": "Half",
+     "price": 170
+    },
+    {
+     "name": "Full",
+     "price": 260
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Palak Paneer",
+   "price": 150,
+   "category": "Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/palak-paneer.svg",
+   "variants": [
+    {
+     "name": "Half",
+     "price": 150
+    },
+    {
+     "name": "Full",
+     "price": 240
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Shahi Paneer",
+   "price": 260,
+   "category": "Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/shahi-paneer.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Mushroom Masala",
+   "price": 230,
+   "category": "Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/mushroom-masala.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Egg Curry",
+   "price": 170,
+   "category": "Non-Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/egg-curry.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Butter Chicken",
+   "price": 200,
+   "category": "Non-Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/butter-chicken.svg",
+   "variants": [
+    {
+     "name": "Half",
+     "price": 200
+    },
+    {
+     "name": "Full",
+     "price": 320
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Chicken Curry",
+   "price": 180,
+   "category": "Non-Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/chicken-curry.svg",
+   "variants": [
+    {
+     "name": "Half",
+     "price": 180
+    },
+    {
+     "name": "Full",
+     "price": 280
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Kadai Chicken",
+   "price": 190,
+   "category": "Non-Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/kadai-chicken.svg",
+   "variants": [
+    {
+     "name": "Half",
+     "price": 190
+    },
+    {
+     "name": "Full",
+     "price": 300
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Chicken Chettinad",
+   "price": 310,
+   "category": "Non-Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/chicken-chettinad.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Mutton Rogan Josh",
+   "price": 260,
+   "category": "Non-Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/mutton-rogan-josh.svg",
+   "variants": [
+    {
+     "name": "Half",
+     "price": 260
+    },
+    {
+     "name": "Full",
+     "price": 420
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Mutton Keema",
+   "price": 380,
+   "category": "Non-Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/mutton-keema.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Fish Curry",
+   "price": 340,
+   "category": "Non-Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/fish-curry.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Prawn Masala",
+   "price": 420,
+   "category": "Non-Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/prawn-masala.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Laal Maas",
+   "price": 450,
+   "category": "Non-Veg Curries",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/laal-maas.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Steamed Rice",
+   "price": 100,
+   "category": "Rice",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/steamed-rice.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Jeera Rice",
+   "price": 130,
+   "category": "Rice",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/jeera-rice.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Veg Pulao",
+   "price": 170,
+   "category": "Rice",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/veg-pulao.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Curd Rice",
+   "price": 130,
+   "category": "Rice",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/curd-rice.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Lemon Rice",
+   "price": 130,
+   "category": "Rice",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/lemon-rice.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Veg Biryani",
+   "price": 140,
+   "category": "Rice",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/veg-biryani.svg",
+   "variants": [
+    {
+     "name": "Half",
+     "price": 140
+    },
+    {
+     "name": "Full",
+     "price": 220
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Egg Biryani",
+   "price": 150,
+   "category": "Rice",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/egg-biryani.svg",
+   "variants": [
+    {
+     "name": "Half",
+     "price": 150
+    },
+    {
+     "name": "Full",
+     "price": 240
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Chicken Biryani",
+   "price": 190,
+   "category": "Rice",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/chicken-biryani.svg",
+   "variants": [
+    {
+     "name": "Hyderabadi Half",
+     "price": 190
+    },
+    {
+     "name": "Hyderabadi Full",
+     "price": 300
+    },
+    {
+     "name": "Lucknowi Half",
+     "price": 200
+    },
+    {
+     "name": "Lucknowi Full",
+     "price": 310
+    }
+   ],
+   "addons": [
+    {
+     "name": "Extra raita",
+     "price": 25
+    },
+    {
+     "name": "Boiled egg",
+     "price": 20
+    }
+   ],
+   "dailyLimit": 60
+  },
+  {
+   "name": "Mutton Biryani",
+   "price": 240,
+   "category": "Rice",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/mutton-biryani.svg",
+   "variants": [
+    {
+     "name": "Half",
+     "price": 240
+    },
+    {
+     "name": "Full",
+     "price": 380
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Prawn Biryani",
+   "price": 400,
+   "category": "Rice",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/prawn-biryani.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Tawa Roti",
+   "price": 20,
+   "category": "Breads",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/tawa-roti.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Butter Roti",
+   "price": 30,
+   "category": "Breads",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/butter-roti.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Plain Naan",
+   "price": 40,
+   "category": "Breads",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/plain-naan.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Butter Naan",
+   "price": 50,
+   "category": "Breads",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/butter-naan.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Garlic Naan",
+   "price": 65,
+   "category": "Breads",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/garlic-naan.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Cheese Naan",
+   "price": 90,
+   "category": "Breads",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/cheese-naan.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Lachha Paratha",
+   "price": 60,
+   "category": "Breads",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/lachha-paratha.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Kulcha",
+   "price": 60,
+   "category": "Breads",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/kulcha.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Missi Roti",
+   "price": 45,
+   "category": "Breads",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/missi-roti.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Rumali Roti",
+   "price": 35,
+   "category": "Breads",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/rumali-roti.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Raita",
+   "price": 60,
+   "category": "Sides",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/raita.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Green Salad",
+   "price": 70,
+   "category": "Sides",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/green-salad.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Papad",
+   "price": 25,
+   "category": "Sides",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/papad.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Pickle",
+   "price": 20,
+   "category": "Sides",
+   "sections": [
+    "Lunch",
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/pickle.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Pani Puri",
+   "price": 50,
+   "category": "Street Food & Chaat",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/pani-puri.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Sev Puri",
+   "price": 60,
+   "category": "Street Food & Chaat",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/sev-puri.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Bhel Puri",
+   "price": 60,
+   "category": "Street Food & Chaat",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/bhel-puri.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Dahi Puri",
+   "price": 70,
+   "category": "Street Food & Chaat",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/dahi-puri.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Papdi Chaat",
+   "price": 70,
+   "category": "Street Food & Chaat",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/papdi-chaat.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Aloo Tikki Chaat",
+   "price": 80,
+   "category": "Street Food & Chaat",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/aloo-tikki-chaat.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Samosa (2 pcs)",
+   "price": 40,
+   "category": "Street Food & Chaat",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/samosa-2-pcs.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Samosa Chaat",
+   "price": 80,
+   "category": "Street Food & Chaat",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/samosa-chaat.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Kachori",
+   "price": 40,
+   "category": "Street Food & Chaat",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/kachori.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Vada Pav",
+   "price": 40,
+   "category": "Street Food & Chaat",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/vada-pav.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Pav Bhaji",
+   "price": 120,
+   "category": "Street Food & Chaat",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/pav-bhaji.svg",
+   "variants": [],
+   "addons": [
+    {
+     "name": "Extra pav",
+     "price": 20
+    },
+    {
+     "name": "Extra butter",
+     "price": 15
+    }
+   ],
+   "dailyLimit": null
+  },
+  {
+   "name": "Dabeli",
+   "price": 50,
+   "category": "Street Food & Chaat",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/dabeli.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Onion Pakora",
+   "price": 80,
+   "category": "Pakoras",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/onion-pakora.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Paneer Pakora",
+   "price": 140,
+   "category": "Pakoras",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/paneer-pakora.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Mirchi Bajji",
+   "price": 70,
+   "category": "Pakoras",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/mirchi-bajji.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Mixed Pakora",
+   "price": 110,
+   "category": "Pakoras",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/mixed-pakora.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Veg Burger",
+   "price": 120,
+   "category": "Fast Food",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/veg-burger.svg",
+   "variants": [],
+   "addons": [
+    {
+     "name": "Cheese slice",
+     "price": 20
+    }
+   ],
+   "dailyLimit": null
+  },
+  {
+   "name": "Chicken Burger",
+   "price": 160,
+   "category": "Fast Food",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": false,
+   "photo": "/food/chicken-burger.svg",
+   "variants": [],
+   "addons": [
+    {
+     "name": "Cheese slice",
+     "price": 20
+    }
+   ],
+   "dailyLimit": null
+  },
+  {
+   "name": "French Fries",
+   "price": 100,
+   "category": "Fast Food",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/french-fries.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Peri Peri Fries",
+   "price": 120,
+   "category": "Fast Food",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/peri-peri-fries.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Cheese Fries",
+   "price": 140,
+   "category": "Fast Food",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/cheese-fries.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Nachos",
+   "price": 160,
+   "category": "Fast Food",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/nachos.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Garlic Bread",
+   "price": 120,
+   "category": "Fast Food",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/garlic-bread.svg",
+   "variants": [],
+   "addons": [
+    {
+     "name": "Cheese",
+     "price": 30
+    }
+   ],
+   "dailyLimit": null
+  },
+  {
+   "name": "Cheese Corn Balls",
+   "price": 150,
+   "category": "Fast Food",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/cheese-corn-balls.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Veg Spring Rolls",
+   "price": 140,
+   "category": "Fast Food",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/veg-spring-rolls.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Veg Momos",
+   "price": 120,
+   "category": "Fast Food",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/veg-momos.svg",
+   "variants": [
+    {
+     "name": "Steamed",
+     "price": 120
+    },
+    {
+     "name": "Fried",
+     "price": 140
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Chicken Momos",
+   "price": 150,
+   "category": "Fast Food",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": false,
+   "photo": "/food/chicken-momos.svg",
+   "variants": [
+    {
+     "name": "Steamed",
+     "price": 150
+    },
+    {
+     "name": "Fried",
+     "price": 170
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Veg Frankie Roll",
+   "price": 110,
+   "category": "Fast Food",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/veg-frankie-roll.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Chicken Frankie Roll",
+   "price": 150,
+   "category": "Fast Food",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": false,
+   "photo": "/food/chicken-frankie-roll.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Margherita Pizza",
+   "price": 250,
+   "category": "Pizza & Pasta",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/margherita-pizza.svg",
+   "variants": [
+    {
+     "name": "Regular",
+     "price": 250
+    },
+    {
+     "name": "Large",
+     "price": 420
+    }
+   ],
+   "addons": [
+    {
+     "name": "Extra cheese",
+     "price": 50
+    }
+   ],
+   "dailyLimit": null
+  },
+  {
+   "name": "Farmhouse Pizza",
+   "price": 320,
+   "category": "Pizza & Pasta",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/farmhouse-pizza.svg",
+   "variants": [
+    {
+     "name": "Regular",
+     "price": 320
+    },
+    {
+     "name": "Large",
+     "price": 520
+    }
+   ],
+   "addons": [
+    {
+     "name": "Extra cheese",
+     "price": 50
+    }
+   ],
+   "dailyLimit": null
+  },
+  {
+   "name": "Paneer Tikka Pizza",
+   "price": 340,
+   "category": "Pizza & Pasta",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/paneer-tikka-pizza.svg",
+   "variants": [
+    {
+     "name": "Regular",
+     "price": 340
+    },
+    {
+     "name": "Large",
+     "price": 550
+    }
+   ],
+   "addons": [
+    {
+     "name": "Extra cheese",
+     "price": 50
+    }
+   ],
+   "dailyLimit": null
+  },
+  {
+   "name": "Chicken BBQ Pizza",
+   "price": 380,
+   "category": "Pizza & Pasta",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": false,
+   "photo": "/food/chicken-bbq-pizza.svg",
+   "variants": [
+    {
+     "name": "Regular",
+     "price": 380
+    },
+    {
+     "name": "Large",
+     "price": 600
+    }
+   ],
+   "addons": [
+    {
+     "name": "Extra cheese",
+     "price": 50
+    }
+   ],
+   "dailyLimit": null
+  },
+  {
+   "name": "White Sauce Pasta",
+   "price": 260,
+   "category": "Pizza & Pasta",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/white-sauce-pasta.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Red Sauce Pasta",
+   "price": 240,
+   "category": "Pizza & Pasta",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/red-sauce-pasta.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Pink Sauce Pasta",
+   "price": 260,
+   "category": "Pizza & Pasta",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/pink-sauce-pasta.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Truffle Mushroom Pasta",
+   "price": 380,
+   "category": "Pizza & Pasta",
+   "sections": [
+    "Evening Snacks"
+   ],
+   "veg": true,
+   "photo": "/food/truffle-mushroom-pasta.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Paneer Tikka",
+   "price": 280,
+   "category": "Tandoor & Starters",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/paneer-tikka.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Hara Bhara Kebab",
+   "price": 220,
+   "category": "Tandoor & Starters",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/hara-bhara-kebab.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Tandoori Mushroom",
+   "price": 240,
+   "category": "Tandoor & Starters",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/tandoori-mushroom.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Dahi Kebab",
+   "price": 240,
+   "category": "Tandoor & Starters",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/dahi-kebab.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Chicken Tikka",
+   "price": 320,
+   "category": "Tandoor & Starters",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/chicken-tikka.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Tandoori Chicken",
+   "price": 240,
+   "category": "Tandoor & Starters",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/tandoori-chicken.svg",
+   "variants": [
+    {
+     "name": "Half",
+     "price": 240
+    },
+    {
+     "name": "Full",
+     "price": 380
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Chicken Malai Tikka",
+   "price": 340,
+   "category": "Tandoor & Starters",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/chicken-malai-tikka.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Reshmi Kebab",
+   "price": 340,
+   "category": "Tandoor & Starters",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/reshmi-kebab.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Seekh Kebab",
+   "price": 360,
+   "category": "Tandoor & Starters",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/seekh-kebab.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Galouti Kebab",
+   "price": 420,
+   "category": "Tandoor & Starters",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/galouti-kebab.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Tandoori Pomfret",
+   "price": 520,
+   "category": "Tandoor & Starters",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/tandoori-pomfret.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": 15
+  },
+  {
+   "name": "Tandoori Prawns",
+   "price": 560,
+   "category": "Tandoor & Starters",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/tandoori-prawns.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Lamb Chops",
+   "price": 650,
+   "category": "Tandoor & Starters",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/lamb-chops.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": 15
+  },
+  {
+   "name": "Veg Manchurian",
+   "price": 200,
+   "category": "Indo-Chinese",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/veg-manchurian.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Gobi Manchurian",
+   "price": 190,
+   "category": "Indo-Chinese",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/gobi-manchurian.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Chilli Paneer",
+   "price": 250,
+   "category": "Indo-Chinese",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/chilli-paneer.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Chilli Chicken",
+   "price": 290,
+   "category": "Indo-Chinese",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/chilli-chicken.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Chicken 65",
+   "price": 290,
+   "category": "Indo-Chinese",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/chicken-65.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Dragon Chicken",
+   "price": 320,
+   "category": "Indo-Chinese",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/dragon-chicken.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Veg Hakka Noodles",
+   "price": 190,
+   "category": "Indo-Chinese",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/veg-hakka-noodles.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Veg Schezwan Noodles",
+   "price": 210,
+   "category": "Indo-Chinese",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/veg-schezwan-noodles.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Veg Fried Rice",
+   "price": 190,
+   "category": "Indo-Chinese",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/veg-fried-rice.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Egg Fried Rice",
+   "price": 210,
+   "category": "Indo-Chinese",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/egg-fried-rice.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Chicken Fried Rice",
+   "price": 240,
+   "category": "Indo-Chinese",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/chicken-fried-rice.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Hot & Sour Soup",
+   "price": 130,
+   "category": "Indo-Chinese",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/hot-and-sour-soup.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Manchow Soup",
+   "price": 130,
+   "category": "Indo-Chinese",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/manchow-soup.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Sweet Corn Soup",
+   "price": 120,
+   "category": "Indo-Chinese",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/sweet-corn-soup.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Grilled Chicken with Mash",
+   "price": 420,
+   "category": "Continental",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/grilled-chicken-with-mash.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Fish & Chips",
+   "price": 450,
+   "category": "Continental",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/fish-and-chips.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Veg Lasagna",
+   "price": 380,
+   "category": "Continental",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/veg-lasagna.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Veg Sizzler",
+   "price": 380,
+   "category": "Continental",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/veg-sizzler.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Chicken Sizzler",
+   "price": 450,
+   "category": "Continental",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/chicken-sizzler.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Mushroom Risotto",
+   "price": 420,
+   "category": "Continental",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": true,
+   "photo": "/food/mushroom-risotto.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Grilled Salmon",
+   "price": 850,
+   "category": "Continental",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/grilled-salmon.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": 10
+  },
+  {
+   "name": "Tenderloin Steak",
+   "price": 950,
+   "category": "Continental",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/tenderloin-steak.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": 10
+  },
+  {
+   "name": "Dum Pukht Biryani",
+   "price": 520,
+   "category": "Chef's Specials",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/dum-pukht-biryani.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": 20
+  },
+  {
+   "name": "Nalli Nihari",
+   "price": 580,
+   "category": "Chef's Specials",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/nalli-nihari.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": 15
+  },
+  {
+   "name": "Lobster Thermidor",
+   "price": 1800,
+   "category": "Chef's Specials",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/lobster-thermidor.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": 6
+  },
+  {
+   "name": "Raan-e-Sikandari (for sharing)",
+   "price": 2200,
+   "category": "Chef's Specials",
+   "sections": [
+    "Dinner"
+   ],
+   "veg": false,
+   "photo": "/food/raan-e-sikandari-for-sharing.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": 4
+  },
+  {
+   "name": "Gulab Jamun",
+   "price": 70,
+   "category": "Indian Sweets",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/gulab-jamun.svg",
+   "variants": [],
+   "addons": [
+    {
+     "name": "Vanilla ice cream",
+     "price": 40
+    }
+   ],
+   "dailyLimit": null
+  },
+  {
+   "name": "Rasgulla",
+   "price": 70,
+   "category": "Indian Sweets",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/rasgulla.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Rasmalai",
+   "price": 100,
+   "category": "Indian Sweets",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/rasmalai.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Gajar Halwa",
+   "price": 110,
+   "category": "Indian Sweets",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/gajar-halwa.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Moong Dal Halwa",
+   "price": 130,
+   "category": "Indian Sweets",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/moong-dal-halwa.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Kheer",
+   "price": 90,
+   "category": "Indian Sweets",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/kheer.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Phirni",
+   "price": 90,
+   "category": "Indian Sweets",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/phirni.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Jalebi",
+   "price": 70,
+   "category": "Indian Sweets",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/jalebi.svg",
+   "variants": [],
+   "addons": [
+    {
+     "name": "Rabdi",
+     "price": 40
+    }
+   ],
+   "dailyLimit": null
+  },
+  {
+   "name": "Shahi Tukda",
+   "price": 130,
+   "category": "Indian Sweets",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/shahi-tukda.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Double Ka Meetha",
+   "price": 120,
+   "category": "Indian Sweets",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/double-ka-meetha.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Malai Kulfi",
+   "price": 80,
+   "category": "Kulfi",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/malai-kulfi.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Kesar Pista Kulfi",
+   "price": 100,
+   "category": "Kulfi",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/kesar-pista-kulfi.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Mango Kulfi",
+   "price": 90,
+   "category": "Kulfi",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/mango-kulfi.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Rabdi Falooda Kulfi",
+   "price": 150,
+   "category": "Kulfi",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/rabdi-falooda-kulfi.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Vanilla Ice Cream",
+   "price": 70,
+   "category": "Ice Cream Scoops",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/vanilla-ice-cream.svg",
+   "variants": [
+    {
+     "name": "1 scoop",
+     "price": 70
+    },
+    {
+     "name": "2 scoops",
+     "price": 130
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Chocolate Ice Cream",
+   "price": 70,
+   "category": "Ice Cream Scoops",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/chocolate-ice-cream.svg",
+   "variants": [
+    {
+     "name": "1 scoop",
+     "price": 70
+    },
+    {
+     "name": "2 scoops",
+     "price": 130
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Strawberry Ice Cream",
+   "price": 70,
+   "category": "Ice Cream Scoops",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/strawberry-ice-cream.svg",
+   "variants": [
+    {
+     "name": "1 scoop",
+     "price": 70
+    },
+    {
+     "name": "2 scoops",
+     "price": 130
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Butterscotch Ice Cream",
+   "price": 80,
+   "category": "Ice Cream Scoops",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/butterscotch-ice-cream.svg",
+   "variants": [
+    {
+     "name": "1 scoop",
+     "price": 80
+    },
+    {
+     "name": "2 scoops",
+     "price": 150
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Mango Ice Cream",
+   "price": 80,
+   "category": "Ice Cream Scoops",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/mango-ice-cream.svg",
+   "variants": [
+    {
+     "name": "1 scoop",
+     "price": 80
+    },
+    {
+     "name": "2 scoops",
+     "price": 150
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Black Currant Ice Cream",
+   "price": 80,
+   "category": "Ice Cream Scoops",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/black-currant-ice-cream.svg",
+   "variants": [
+    {
+     "name": "1 scoop",
+     "price": 80
+    },
+    {
+     "name": "2 scoops",
+     "price": 150
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Tutti Frutti Ice Cream",
+   "price": 80,
+   "category": "Ice Cream Scoops",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/tutti-frutti-ice-cream.svg",
+   "variants": [
+    {
+     "name": "1 scoop",
+     "price": 80
+    },
+    {
+     "name": "2 scoops",
+     "price": 150
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Pista Ice Cream",
+   "price": 80,
+   "category": "Ice Cream Scoops",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/pista-ice-cream.svg",
+   "variants": [
+    {
+     "name": "1 scoop",
+     "price": 80
+    },
+    {
+     "name": "2 scoops",
+     "price": 150
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Cookies & Cream Ice Cream",
+   "price": 80,
+   "category": "Ice Cream Scoops",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/cookies-and-cream-ice-cream.svg",
+   "variants": [
+    {
+     "name": "1 scoop",
+     "price": 80
+    },
+    {
+     "name": "2 scoops",
+     "price": 150
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Coffee Ice Cream",
+   "price": 80,
+   "category": "Ice Cream Scoops",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/coffee-ice-cream.svg",
+   "variants": [
+    {
+     "name": "1 scoop",
+     "price": 80
+    },
+    {
+     "name": "2 scoops",
+     "price": 150
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Hot Chocolate Fudge",
+   "price": 180,
+   "category": "Sundaes",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/hot-chocolate-fudge.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Banana Split",
+   "price": 190,
+   "category": "Sundaes",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/banana-split.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Brownie with Ice Cream",
+   "price": 190,
+   "category": "Sundaes",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": false,
+   "photo": "/food/brownie-with-ice-cream.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Death by Chocolate",
+   "price": 230,
+   "category": "Sundaes",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/death-by-chocolate.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Fruit Sundae",
+   "price": 170,
+   "category": "Sundaes",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/fruit-sundae.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Belgian Chocolate Mousse",
+   "price": 260,
+   "category": "Premium Desserts",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/belgian-chocolate-mousse.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "New York Cheesecake",
+   "price": 320,
+   "category": "Premium Desserts",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/new-york-cheesecake.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Tiramisu",
+   "price": 340,
+   "category": "Premium Desserts",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": false,
+   "photo": "/food/tiramisu.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Crème Brûlée",
+   "price": 320,
+   "category": "Premium Desserts",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": false,
+   "photo": "/food/creme-brulee.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Gelato",
+   "price": 220,
+   "category": "Premium Desserts",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/gelato.svg",
+   "variants": [
+    {
+     "name": "Hazelnut",
+     "price": 220
+    },
+    {
+     "name": "Pistachio",
+     "price": 240
+    }
+   ],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Chocolate Lava Cake",
+   "price": 240,
+   "category": "Premium Desserts",
+   "sections": [
+    "Desserts"
+   ],
+   "veg": true,
+   "photo": "/food/chocolate-lava-cake.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Cutting Chai",
+   "price": 20,
+   "category": "Hot Drinks",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/cutting-chai.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Masala Chai",
+   "price": 30,
+   "category": "Hot Drinks",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/masala-chai.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Ginger Tea",
+   "price": 30,
+   "category": "Hot Drinks",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/ginger-tea.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Green Tea",
+   "price": 50,
+   "category": "Hot Drinks",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/green-tea.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Filter Coffee",
+   "price": 40,
+   "category": "Hot Drinks",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/filter-coffee.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Hot Chocolate",
+   "price": 120,
+   "category": "Hot Drinks",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/hot-chocolate.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Haldi Doodh",
+   "price": 70,
+   "category": "Hot Drinks",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/haldi-doodh.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Espresso",
+   "price": 90,
+   "category": "Coffee Bar",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/espresso.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Americano",
+   "price": 120,
+   "category": "Coffee Bar",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/americano.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Cappuccino",
+   "price": 150,
+   "category": "Coffee Bar",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/cappuccino.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Latte",
+   "price": 160,
+   "category": "Coffee Bar",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/latte.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Mocha",
+   "price": 180,
+   "category": "Coffee Bar",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/mocha.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Cold Coffee",
+   "price": 150,
+   "category": "Coffee Bar",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/cold-coffee.svg",
+   "variants": [],
+   "addons": [
+    {
+     "name": "Ice cream scoop",
+     "price": 40
+    }
+   ],
+   "dailyLimit": null
+  },
+  {
+   "name": "Iced Latte",
+   "price": 170,
+   "category": "Coffee Bar",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/iced-latte.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Frappuccino",
+   "price": 210,
+   "category": "Coffee Bar",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/frappuccino.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Affogato",
+   "price": 190,
+   "category": "Coffee Bar",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/affogato.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Orange Juice",
+   "price": 100,
+   "category": "Fresh Juices",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/orange-juice.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Mosambi Juice",
+   "price": 90,
+   "category": "Fresh Juices",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/mosambi-juice.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Pineapple Juice",
+   "price": 100,
+   "category": "Fresh Juices",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/pineapple-juice.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Watermelon Juice",
+   "price": 90,
+   "category": "Fresh Juices",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/watermelon-juice.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Apple Juice",
+   "price": 120,
+   "category": "Fresh Juices",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/apple-juice.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Pomegranate Juice",
+   "price": 140,
+   "category": "Fresh Juices",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/pomegranate-juice.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Grape Juice",
+   "price": 110,
+   "category": "Fresh Juices",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/grape-juice.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Carrot Juice",
+   "price": 90,
+   "category": "Fresh Juices",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/carrot-juice.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "ABC (Apple-Beetroot-Carrot) Juice",
+   "price": 130,
+   "category": "Fresh Juices",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/abc-apple-beetroot-carrot-juice.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Mixed Fruit Juice",
+   "price": 120,
+   "category": "Fresh Juices",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/mixed-fruit-juice.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Sugarcane Juice",
+   "price": 60,
+   "category": "Fresh Juices",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/sugarcane-juice.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Vanilla Milkshake",
+   "price": 130,
+   "category": "Milkshakes",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/vanilla-milkshake.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Chocolate Milkshake",
+   "price": 140,
+   "category": "Milkshakes",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/chocolate-milkshake.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Strawberry Milkshake",
+   "price": 140,
+   "category": "Milkshakes",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/strawberry-milkshake.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Mango Milkshake",
+   "price": 150,
+   "category": "Milkshakes",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/mango-milkshake.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Banana Milkshake",
+   "price": 130,
+   "category": "Milkshakes",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/banana-milkshake.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Chikoo Milkshake",
+   "price": 140,
+   "category": "Milkshakes",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/chikoo-milkshake.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Butterscotch Milkshake",
+   "price": 150,
+   "category": "Milkshakes",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/butterscotch-milkshake.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Oreo Milkshake",
+   "price": 170,
+   "category": "Milkshakes",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/oreo-milkshake.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "KitKat Milkshake",
+   "price": 180,
+   "category": "Milkshakes",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/kitkat-milkshake.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Ferrero Rocher Milkshake",
+   "price": 230,
+   "category": "Milkshakes",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/ferrero-rocher-milkshake.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Nutella Milkshake",
+   "price": 210,
+   "category": "Milkshakes",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/nutella-milkshake.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Kesar Badam Milkshake",
+   "price": 170,
+   "category": "Milkshakes",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/kesar-badam-milkshake.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Mixed Berry Smoothie",
+   "price": 190,
+   "category": "Smoothies",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/mixed-berry-smoothie.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Mango Banana Smoothie",
+   "price": 180,
+   "category": "Smoothies",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/mango-banana-smoothie.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Peanut Butter Banana Smoothie",
+   "price": 200,
+   "category": "Smoothies",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/peanut-butter-banana-smoothie.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Green Detox Smoothie",
+   "price": 190,
+   "category": "Smoothies",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/green-detox-smoothie.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Sweet Lassi",
+   "price": 80,
+   "category": "Traditional Coolers",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/sweet-lassi.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Salted Lassi",
+   "price": 70,
+   "category": "Traditional Coolers",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/salted-lassi.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Mango Lassi",
+   "price": 110,
+   "category": "Traditional Coolers",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/mango-lassi.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Chaas (Buttermilk)",
+   "price": 50,
+   "category": "Traditional Coolers",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/chaas-buttermilk.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Nimbu Pani",
+   "price": 50,
+   "category": "Traditional Coolers",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/nimbu-pani.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Jaljeera",
+   "price": 50,
+   "category": "Traditional Coolers",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/jaljeera.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Aam Panna",
+   "price": 70,
+   "category": "Traditional Coolers",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/aam-panna.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Kokum Sharbat",
+   "price": 70,
+   "category": "Traditional Coolers",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/kokum-sharbat.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Rose Milk",
+   "price": 80,
+   "category": "Traditional Coolers",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/rose-milk.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Badam Milk",
+   "price": 90,
+   "category": "Traditional Coolers",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/badam-milk.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Falooda",
+   "price": 150,
+   "category": "Traditional Coolers",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/falooda.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Tender Coconut Water",
+   "price": 70,
+   "category": "Traditional Coolers",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/tender-coconut-water.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Virgin Mojito",
+   "price": 160,
+   "category": "Mocktails",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/virgin-mojito.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Blue Lagoon",
+   "price": 170,
+   "category": "Mocktails",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/blue-lagoon.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Fruit Punch",
+   "price": 170,
+   "category": "Mocktails",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/fruit-punch.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Watermelon Cooler",
+   "price": 160,
+   "category": "Mocktails",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/watermelon-cooler.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Virgin Pina Colada",
+   "price": 190,
+   "category": "Mocktails",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/virgin-pina-colada.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Kala Khatta",
+   "price": 110,
+   "category": "Mocktails",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/kala-khatta.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Masala Cola",
+   "price": 90,
+   "category": "Mocktails",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/masala-cola.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Coke",
+   "price": 50,
+   "category": "Soft Drinks & Water",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/coke.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Sprite",
+   "price": 50,
+   "category": "Soft Drinks & Water",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/sprite.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Fanta",
+   "price": 50,
+   "category": "Soft Drinks & Water",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/fanta.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Soda",
+   "price": 40,
+   "category": "Soft Drinks & Water",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/soda.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Mineral Water",
+   "price": 30,
+   "category": "Soft Drinks & Water",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/mineral-water.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  },
+  {
+   "name": "Imported Sparkling Water",
+   "price": 180,
+   "category": "Soft Drinks & Water",
+   "sections": [
+    "Drinks"
+   ],
+   "veg": true,
+   "photo": "/food/imported-sparkling-water.svg",
+   "variants": [],
+   "addons": [],
+   "dailyLimit": null
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+# Render Blueprint: creates the TableTap web app and its PostgreSQL database together.
+# On Render: New → Blueprint → pick this GitHub repository → enter OWNER_PIN when asked → Apply.
+services:
+  - type: web
+    name: tabletap
+    runtime: node
+    region: singapore            # closest Render region to India; must match the database
+    plan: free                   # free plan sleeps after ~15 min without visitors; choose a paid plan to keep it awake
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: OWNER_PIN           # your secret owner PIN (6-8 digits); Render asks for it when you apply the Blueprint
+        sync: false
+      - key: RESTAURANT_TZ
+        value: Asia/Kolkata
+      - key: DATABASE_URL        # filled in automatically from the database below
+        fromDatabase:
+          name: tabletap-db
+          property: connectionString
+      # Payments are OFF until you add these two (then orders need Razorpay payment):
+      # - key: RAZORPAY_KEY_ID
+      #   sync: false
+      # - key: RAZORPAY_KEY_SECRET
+      #   sync: false
+      # - key: RAZORPAY_WEBHOOK_SECRET
+      #   sync: false
+
+databases:
+  - name: tabletap-db
+    region: singapore
+    plan: free                   # check Render's pricing: free databases have limits; choose a paid plan to keep data long-term
+    databaseName: tabletap
+    user: tabletap
+    ipAllowList: []              # only the app can reach the database, nothing from the internet
