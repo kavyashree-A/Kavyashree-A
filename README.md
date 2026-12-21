@@ -1,6 +1,5 @@
 ## Hi there 👋
-[![An image of @kavyashree-a's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/kavyashree-a)](https://holopin.io/kavyashree-a)
-
+[![An image of @kavyashreea's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/kavyashreea)](https://holopin.io/@kavyashreea)
 <!--
 **kavyashree-A/Kavyashree-A** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
